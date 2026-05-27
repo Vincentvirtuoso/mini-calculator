@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="history"></div>
+
+      <h1>Mini Calculator App</h1>
+
+      <div class="display">
+        <div class="screen"></div>
+        <div class="display-actions">
+          <button onclick="showHistory()">History</button>
+          <button onclick="handlePaste()" title="Paste expression (Ctrl+V)">
+            Paste
+          </button>
+          <button id="clear" onclick="handleClear(false)">Clear All</button>
+          <button id="solve">=</button>
+        </div>
+      </div>
+
+      <div class="inputs">
+        <button onclick="handleButtonClick(1)">1</button>
+        <button onclick="handleButtonClick(2)">2</button>
+        <button onclick="handleButtonClick(3)">3</button>
+        <button onclick="handleClear()">⌫</button>
+
+        <button onclick="handleButtonClick(4)">4</button>
+        <button onclick="handleButtonClick(5)">5</button>
+        <button onclick="handleButtonClick(6)">6</button>
+        <button class="operator" onclick="handleButtonClick('-', 'operator')">
+          -
+        </button>
+
+        <button onclick="handleButtonClick(7)">7</button>
+        <button onclick="handleButtonClick(8)">8</button>
+        <button onclick="handleButtonClick(9)">9</button>
+        <button class="operator" onclick="handleButtonClick('*', 'operator')">
+          *
+        </button>
+
+        <button onclick="handleButtonClick(0)">0</button>
+        <button onclick="handleButtonClick('.', 'decimal')">.</button>
+        <button class="operator" onclick="handleButtonClick('%', 'operator')">
+          %
+        </button>
+        <button
+          class="operator stretch-col"
+          onclick="handleButtonClick('+', 'operator')"
+        >
+          +
+        </button>
+
+        <button onclick="handleButtonClick('(')">(</button>
+        <button onclick="handleButtonClick(')')">)</button>
+        <button class="operator" onclick="handleButtonClick('/', 'operator')">
+          /
+        </button>
+      </div>
+    </div>
+    <script src="/src/main.js"></script>
+  </body>
+</html>
